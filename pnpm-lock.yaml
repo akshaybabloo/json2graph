@@ -344,7 +344,7 @@ importers:
         version: 3.1.0(svelte@5.57.3(@typescript-eslint/types@8.72.1))(vitest@5.1.1)
       wasm-pack:
         specifier: ^0.15.1
-        version: 0.15.1
+        version: 0.15.2
       wrangler:
         specifier: ^4.156.0
         version: 4.165.0(@types/node@26.6.6)(vitest@5.1.1)
@@ -3517,8 +3517,8 @@ packages:
   w3c-keyname@2.2.8:
     resolution: {integrity: sha512-dpojBhNsCNN7T82Tm7k26A6G9ML3NkhDsnw9n/eoxSRlVBB4CEtIQ/KTCLI2Fwf3ataSXRhYFkQi3SlnFwPvPQ==}
 
-  wasm-pack@0.15.1:
-    resolution: {integrity: sha512-PF9zzc5tBVwN0E4Vff9o4hXWbg2VMt8YBhA0CiJ+T98cn2i1ElXSs9Hww6ZCWOVn+Kke3WMSPNXDdlMn7DXvnA==}
+  wasm-pack@0.15.2:
+    resolution: {integrity: sha512-Yh6K+QdOmFRPCYVA2PXmFSccjyXV1rLAMGJ8sPrQpc6FyDK2Y791UEHPjzWiK5iw3BtM+o5zPFqecnq8jvv1MQ==}
     engines: {node: '>=16'}
     hasBin: true
 
@@ -6807,7 +6807,7 @@ snapshots:
 
   w3c-keyname@2.2.8: {}
 
-  wasm-pack@0.15.1:
+  wasm-pack@0.15.2:
     dependencies:
       tar: 7.5.22
 
